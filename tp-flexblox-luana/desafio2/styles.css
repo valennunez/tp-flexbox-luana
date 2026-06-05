@@ -1,0 +1,10 @@
+.caja-chica { height: 60px; }
+.caja-grande { height: 150px; }
+.caja-mediana{ height: 100px; }
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+ align-items:center;
+}
+/*Lo que pasa si uso align-items:stretch es que las cajas quedan del lado izquierdo pero si uso align-items:center las cajas se mueven hacia el centro.*/

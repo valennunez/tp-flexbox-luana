@@ -1,0 +1,12 @@
+section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 400px;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+img{
+   width: 400px; 
+   height: 400px;
+}
+/*Si no utilizo flex-wrap:wrap las imagenes quedan todas en horizontal una al lado de la otra. Cuando no entran las imagenes empiezan a desplazarse hacia abajo y al ado hasta ocupar todo el espacio.*/

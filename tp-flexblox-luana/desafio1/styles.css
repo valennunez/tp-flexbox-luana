@@ -1,0 +1,12 @@
+span {
+    display:flex;
+    justify-content:flex-start;
+}
+/*Elegí justify-content:flex-start porque necesitaba que el logo estuviera del lado izquierdo*/
+div{
+     display:flex;
+     justify-content:flex-end;
+     align-items: flex-start;
+     gap:15px;
+}
+/* Elegí justify-content:flex-end porque necesitaba mover los enlances al lado derecho.*/

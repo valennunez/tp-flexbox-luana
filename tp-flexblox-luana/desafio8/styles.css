@@ -1,0 +1,9 @@
+.pantalla {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 500px;
+}
+/*Es importante darle una altura al contenedor que el centrado quede vertical porque sin eso no queda en el centro.*/

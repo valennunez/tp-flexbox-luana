@@ -1,0 +1,9 @@
+.menu-lateral{
+    display:flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: wrap;
+    align-items: center;
+    gap:15px;
+}
+/*Cuando uso flex-direction:column el eje principal pasa a ser el vertical, si cambia como funciona el justify-content ya que alinea los elementos verticalmente.*/

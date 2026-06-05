@@ -1,0 +1,19 @@
+.secciones{
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  height: 100px;
+}
+
+.intro {
+  order: 2;
+}
+
+.info {
+  order: 3;
+}
+
+.destacado {
+  order: 1;
+}
+/*El valor de orden que tiene un elemento por defecto es 0 y sirve para poder modificar la posición en la que se encuentra un elemento sin cambiar el HTML, manteniendo el orden del código.*/
